@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Новости | СШОР Экажево</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400;14..32,500;14..32,600;14..32,700&display=swap');
+    * { font-family: 'Inter', system-ui, -apple-system, sans-serif; }
+    .shadow-soft { box-shadow: 0 8px 30px rgba(0, 20, 60, 0.08); }
+    .shadow-hover { transition: box-shadow 0.2s ease, transform 0.2s ease; }
+    .shadow-hover:hover { box-shadow: 0 16px 40px rgba(0, 40, 100, 0.12); transform: translateY(-4px); }
+    .gradient-blue { background: linear-gradient(135deg, #0b2b5c 0%, #1a4b8c 100%); }
+    .bg-soft-blue { background-color: #f0f5fe; }
+    .border-blue-light { border-color: #d9e6f5; }
+    .text-primary { color: #0b2b5c; }
+    .badge-blue { background: #dbeafe; color: #1e4a7a; }
+    .avatar-placeholder {
+      background: linear-gradient(145deg, #d4e2f5, #b8cee8);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 700;
+      color: #0b2b5c;
+    }
+  </style>
+</head>
+<body class="bg-white text-gray-800 antialiased">
+
+  <!-- ШАПКА -->
+  <header class="bg-white border-b border-blue-light/60 sticky top-0 z-30 shadow-sm">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex justify-between items-center h-16 md:h-20">
+        <div class="flex flex-col">
+          <div>
+            <span class="text-2xl font-bold text-primary tracking-tight">СШОР<span class="text-blue-600">·</span>Экажево</span>
+          </div>
+          <div><span class="hidden sm:inline-block text-xs font-medium text-gray-500 bg-gray-100 px-2 py-0.5 rounded-full">олимпийский резерв</span></div>
+        </div>
+        <nav class="hidden md:flex items-center gap-6 text-sm font-medium">
+          <a href="index.html" class="text-gray-600 hover:text-blue-700 transition">Главная</a>
+          <a href="news.html" class="text-primary hover:text-blue-700 transition font-semibold border-b-2 border-primary">Новости</a>
+          <a href="coaches.html" class="text-gray-600 hover:text-blue-700 transition">Тренеры</a>
+          <a href="schedule.html" class="text-gray-600 hover:text-blue-700 transition">График</a>
+          <a href="about.html" class="text-gray-600 hover:text-blue-700 transition">О нас</a>
+          <a href="docs.html" class="text-gray-600 hover:text-blue-700 transition">Документы</a>
+          <a href="contacts.html" class="text-gray-600 hover:text-blue-700 transition">Контакты</a>
+        </nav>
+        <div class="md:hidden">
+          <button class="text-primary p-2 rounded-lg hover:bg-blue-50 transition" aria-label="Меню">
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
+            </svg>
+          </button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 md:py-12">
+
+    <!-- Заголовок страницы -->
+    <div class="mb-10">
+      <h1 class="text-3xl md:text-4xl font-bold text-primary">Новости</h1>
+      <p class="text-gray-600 mt-2">Актуальные события и достижения школы олимпийского резерва</p>
+    </div>
+
+    <!-- Фильтр по категориям -->
+    <div class="flex flex-wrap gap-3 mb-8">
+      <button class="bg-primary text-white px-4 py-2 rounded-full text-sm font-medium">Все</button>
+      <button class="bg-gray-100 text-gray-700 hover:bg-gray-200 px-4 py-2 rounded-full text-sm font-medium transition">Соревнования</button>
+      <button class="bg-gray-100 text-gray-700 hover:bg-gray-200 px-4 py-2 rounded-full text-sm font-medium transition">Мероприятия</button>
+      <button class="bg-gray-100 text-gray-700 hover:bg-gray-200 px-4 py-2 rounded-full text-sm font-medium transition">Достижения</button>
+      <button class="bg-gray-100 text-gray-700 hover:bg-gray-200 px-4 py-2 rounded-full text-sm font-medium transition">Объявления</button>
+    </div>
+
+    <!-- Список новостей -->
+    <div class="space-y-8">
+      <!-- Новость 1 -->
+      <div class="bg-white rounded-2xl shadow-soft border border-blue-light/40 p-6 shadow-hover transition-all">
+        <div class="flex flex-col md:flex-row md:items-start gap-6">
+          <div class="md:w-48 h-32 bg-gradient-to-br from-blue-100 to-blue-200 rounded-xl flex items-center justify-center text-4xl">🏆</div>
+          <div class="flex-1">
+            <div class="flex flex-wrap items-center gap-3 mb-2">
+              <span class="text-xs font-semibold text-blue-700 bg-blue-50 px-3 py-1 rounded-full">25 августа 2026</span>
+              <span class="text-xs font-medium text-gray-500 bg-gray-100 px-3 py-1 rounded-full">Соревнования</span>
+            </div>
+            <h2 class="text-xl font-bold text-primary mb-2">Победа на первенстве СКФО</h2>
+            <p class="text-gray-600 leading-relaxed">Наши борцы завоевали 5 медалей, из них 3 золотые. Соревнования проходили в г. Владикавказ. Особо отличились Иван Дзауров и Руслан Мальсагов, которые показали лучшие результаты в своих весовых категориях.</p>
+            <a href="#" class="inline-block mt-3 text-blue-700 hover:text-blue-900 text-sm font-medium">Читать полностью →</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Новость 2 -->
+      <div class="bg-white rounded-2xl shadow-soft border border-blue-light/40 p-6 shadow-hover transition-all">
+        <div class="flex flex-col md:flex-row md:items-start gap-6">
+          <div class="md:w-48 h-32 bg-gradient-to-br from-blue-100 to-blue-200 rounded-xl flex items-center justify-center text-4xl">🏫</div>
+          <div class="flex-1">
+            <div class="flex flex-wrap items-center gap-3 mb-2">
+              <span class="text-xs font-semibold text-blue-700 bg-blue-50 px-3 py-1 rounded-full">20 августа 2026</span>
+              <span class="text-xs font-medium text-gray-500 bg-gray-100 px-3 py-1 rounded-full">Мероприятия</span>
+            </div>
+            <h2 class="text-xl font-bold text-primary mb-2">День открытых дверей</h2>
+            <p class="text-gray-600 leading-relaxed">Приглашаем родителей и юных спортсменов познакомиться со школой. В программе: экскурсия по спортивным залам, открытые тренировки, встречи с тренерами. Мероприятие состоится 5 сентября в 10:00.</p>
+            <a href="#" class="inline-block mt-3 text-blue-700 hover:text-blue-900 text-sm font-medium">Читать полностью →</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Новость 3 -->
+      <div class="bg-white rounded-2xl shadow-soft border border-blue-light/40 p-6 shadow-hover transition-all">
+        <div class="flex flex-col md:flex-row md:items-start gap-6">
+          <div class="md:w-48 h-32 bg-gradient-to-br from-blue-100 to-blue-200 rounded-xl flex items-center justify-center text-4xl">🥊</div>
+          <div class="flex-1">
+            <div class="flex flex-wrap items-center gap-3 mb-2">
+              <span class="text-xs font-semibold text-blue-700 bg-blue-50 px-3 py-1 rounded-full">15 августа 2026</span>
+              <span class="text-xs font-medium text-gray-500 bg-gray-100 px-3 py-1 rounded-full">Достижения</span>
+            </div>
+            <h2 class="text-xl font-bold text-primary mb-2">Новый тренажёрный зал для боксёров</h2>
+            <p class="text-gray-600 leading-relaxed">В школе открыт современный тренажёрный зал для боксёров. Оборудование включает профессиональные груши, ринг и силовые тренажёры. Зал уже доступен для тренировок.</p>
+            <a href="#" class="inline-block mt-3 text-blue-700 hover:text-blue-900 text-sm font-medium">Читать полностью →</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Новость 4 -->
+      <div class="bg-white rounded-2xl shadow-soft border border-blue-light/40 p-6 shadow-hover transition-all">
+        <div class="flex flex-col md:flex-row md:items-start gap-6">
+          <div class="md:w-48 h-32 bg-gradient-to-br from-blue-100 to-blue-200 rounded-xl flex items-center justify-center text-4xl">🥋</div>
+          <div class="flex-1">
+            <div class="flex flex-wrap items-center gap-3 mb-2">
+              <span class="text-xs font-semibold text-blue-700 bg-blue-50 px-3 py-1 rounded-full">10 августа 2026</span>
+              <span class="text-xs font-medium text-gray-500 bg-gray-100 px-3 py-1 rounded-full">Соревнования</span>
+            </div>
+            <h2 class="text-xl font-bold text-primary mb-2">Успех дзюдоистов на всероссийском турнире</h2>
+            <p class="text-gray-600 leading-relaxed">Воспитанники школы завоевали 4 медали на всероссийском турнире по дзюдо в г. Москва. Золото принёс Магомед Барахоев, серебро — Иван Дзауров.</p>
+            <a href="#" class="inline-block mt-3 text-blue-700 hover:text-blue-900 text-sm font-medium">Читать полностью →</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Новость 5 -->
+      <div class="bg-white rounded-2xl shadow-soft border border-blue-light/40 p-6 shadow-hover transition-all">
+        <div class="flex flex-col md:flex-row md:items-start gap-6">
+          <div class="md:w-48 h-32 bg-gradient-to-br from-blue-100 to-blue-200 rounded-xl flex items-center justify-center text-4xl">📋</div>
+          <div class="flex-1">
+            <div class="flex flex-wrap items-center gap-3 mb-2">
+              <span class="text-xs font-semibold text-blue-700 bg-blue-50 px-3 py-1 rounded-full">5 августа 2026</span>
+              <span class="text-xs font-medium text-gray-500 bg-gray-100 px-3 py-1 rounded-full">Объявления</span>
+            </div>
+            <h2 class="text-xl font-bold text-primary mb-2">Набор в группы нового сезона</h2>
+            <p class="text-gray-600 leading-relaxed">Открыт набор детей от 7 лет в секции: дзюдо, бокс, вольная борьба, тхэквондо. Занятия начнутся с 1 сентября. Запись проводится в администрации школы.</p>
+            <a href="#" class="inline-block mt-3 text-blue-700 hover:text-blue-900 text-sm font-medium">Читать полностью →</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Пагинация -->
+    <div class="flex justify-center items-center gap-2 mt-10">
+      <button class="px-4 py-2 border border-blue-light rounded-lg text-sm text-gray-600 hover:bg-blue-50 transition">← Назад</button>
+      <button class="px-4 py-2 bg-primary text-white rounded-lg text-sm font-medium">1</button>
+      <button class="px-4 py-2 border border-blue-light rounded-lg text-sm text-gray-600 hover:bg-blue-50 transition">2</button>
+      <button class="px-4 py-2 border border-blue-light rounded-lg text-sm text-gray-600 hover:bg-blue-50 transition">3</button>
+      <button class="px-4 py-2 border border-blue-light rounded-lg text-sm text-gray-600 hover:bg-blue-50 transition">Вперёд →</button>
+    </div>
+
+  </main>
+
+  <!-- ФУТЕР -->
+  <footer class="bg-primary text-white/80 border-t border-blue-700/20 mt-12">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
+      <div class="flex flex-col md:flex-row justify-between items-center gap-4">
+        <div class="flex flex-col items-center gap-2">
+          <span class="text-lg font-bold text-white">СШОР Экажево</span>
+          <span class="text-xs bg-white/10 px-2 py-0.5 rounded-full">олимпийский резерв</span>
+        </div>
+        <div class="text-sm text-blue-200/70 text-center md:text-right">
+          <p>© 2026 Все права защищены</p>
+          <p class="text-xs mt-1">Сайт создан для школы олимпийского резерва</p>
+        </div>
+      </div>
+      <div class="mt-6 pt-4 border-t border-blue-700/20 flex flex-wrap justify-center gap-6 text-sm">
+        <a href="index.html" class="hover:text-white transition">Главная</a>
+        <a href="news.html" class="hover:text-white transition">Новости</a>
+        <a href="coaches.html" class="hover:text-white transition">Тренеры</a>
+        <a href="schedule.html" class="hover:text-white transition">График</a>
+        <a href="about.html" class="hover:text-white transition">О нас</a>
+        <a href="docs.html" class="hover:text-white transition">Документы</a>
+        <a href="contacts.html" class="hover:text-white transition">Контакты</a>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>

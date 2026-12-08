@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>О нас | СШОР Экажево</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400;14..32,500;14..32,600;14..32,700&display=swap');
+    * { font-family: 'Inter', system-ui, -apple-system, sans-serif; }
+    .shadow-soft { box-shadow: 0 8px 30px rgba(0, 20, 60, 0.08); }
+    .shadow-hover { transition: box-shadow 0.2s ease, transform 0.2s ease; }
+    .shadow-hover:hover { box-shadow: 0 16px 40px rgba(0, 40, 100, 0.12); transform: translateY(-4px); }
+    .gradient-blue { background: linear-gradient(135deg, #0b2b5c 0%, #1a4b8c 100%); }
+    .bg-soft-blue { background-color: #f0f5fe; }
+    .border-blue-light { border-color: #d9e6f5; }
+    .text-primary { color: #0b2b5c; }
+  </style>
+</head>
+<body class="bg-white text-gray-800 antialiased">
+
+  <!-- ШАПКА -->
+  <header class="bg-white border-b border-blue-light/60 sticky top-0 z-30 shadow-sm">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex justify-between items-center h-16 md:h-20">
+        <div class="flex items-center gap-2">
+          <span class="text-2xl font-bold text-primary tracking-tight">СШОР<span class="text-blue-600">·</span>Экажево</span>
+          <span class="hidden sm:inline-block text-xs font-medium text-gray-500 bg-gray-100 px-2 py-0.5 rounded-full">олимпийский резерв</span>
+        </div>
+        <nav class="hidden md:flex items-center gap-6 text-sm font-medium">
+          <a href="index.html" class="text-gray-600 hover:text-blue-700 transition">Главная</a>
+          <a href="news.html" class="text-gray-600 hover:text-blue-700 transition">Новости</a>
+          <a href="coaches.html" class="text-gray-600 hover:text-blue-700 transition">Тренеры</a>
+          <a href="schedule.html" class="text-gray-600 hover:text-blue-700 transition">График</a>
+          <a href="about.html" class="text-primary hover:text-blue-700 transition font-semibold border-b-2 border-primary">О нас</a>
+          <a href="docs.html" class="text-gray-600 hover:text-blue-700 transition">Документы</a>
+          <a href="contacts.html" class="text-gray-600 hover:text-blue-700 transition">Контакты</a>
+        </nav>
+        <div class="md:hidden">
+          <button class="text-primary p-2 rounded-lg hover:bg-blue-50 transition" aria-label="Меню">
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
+            </svg>
+          </button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 md:py-12">
+
+    <!-- Заголовок -->
+    <div class="mb-10">
+      <h1 class="text-3xl md:text-4xl font-bold text-primary">📍 О нас</h1>
+      <p class="text-gray-600 mt-2">История, миссия и ценности школы олимпийского резерва</p>
+    </div>
+
+    <!-- Основная информация -->
+    <div class="grid grid-cols-1 lg:grid-cols-3 gap-8 mb-12">
+      <div class="lg:col-span-2">
+        <div class="bg-white rounded-2xl shadow-soft border border-blue-light/40 p-8">
+          <h2 class="text-2xl font-bold text-primary mb-4">История школы</h2>
+          <p class="text-gray-700 leading-relaxed mb-4">
+            Спортивная школа олимпийского резерва Экажево основана в <strong>1998 году</strong>. За годы работы школа воспитала сотни спортсменов, многие из которых стали мастерами спорта, призёрами всероссийских и международных соревнований.
+          </p>
+          <p class="text-gray-700 leading-relaxed mb-4">
+            Сегодня школа — это современный спортивный комплекс, включающий залы для бокса, дзюдо, вольной борьбы, тхэквондо, а также легкоатлетический манеж и плавательный бассейн.
+          </p>
+          <p class="text-gray-700 leading-relaxed">
+            Наша миссия — развитие физической культуры и спорта, выявление и поддержка талантливых спортсменов, подготовка резерва для сборных команд региона и страны.
+          </p>
+        </div>
+      </div>
+
+      <div>
+        <div class="bg-gradient-to-br from-blue-50 to-blue-100 rounded-2xl p-8 border border-blue-light/40">
+          <h3 class="text-xl font-bold text-primary mb-4">📊 Факты</h3>
+          <ul class="space-y-4">
+            <li class="flex items-center gap-3">
+              <span class="text-2xl">🏫</span>
+              <div><span class="block font-bold text-primary text-lg">1998</span><span class="text-sm text-gray-600">год основания</span></div>
+            </li>
+            <li class="flex items-center gap-3">
+              <span class="text-2xl">🏆</span>
+              <div><span class="block font-bold text-primary text-lg">32</span><span class="text-sm text-gray-600">призёра всероссийских турниров</span></div>
+            </li>
+            <li class="flex items-center gap-3">
+              <span class="text-2xl">🥇</span>
+              <div><span class="block font-bold text-primary text-lg">8</span><span class="text-sm text-gray-600">мастеров спорта</span></div>
+            </li>
+            <li class="flex items-center gap-3">
+              <span class="text-2xl">👨‍🏫</span>
+              <div><span class="block font-bold text-primary text-lg">12</span><span class="text-sm text-gray-600">тренеров</span></div>
+            </li>
+            <li class="flex items-center gap-3">
+              <span class="text-2xl">👥</span>
+              <div><span class="block font-bold text-primary text-lg">300+</span><span class="text-sm text-gray-600">воспитанников</span></div>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <!-- Направления -->
+    <div class="mb-12">
+      <h2 class="text-2xl font-bold text-primary mb-6">🥋 Наши виды спорта</h2>
+      <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+        <div class="bg-white rounded-2xl shadow-soft border border-blue-light/40 p-5 text-center shadow-hover transition-all">
+          <div class="text-4xl mb-2">🥊</div>
+          <h3 class="font-bold text-primary">Бокс</h3>
+        </div>
+        <div class="bg-white rounded-2xl shadow-soft border border-blue-light/40 p-5 text-center shadow-hover transition-all">
+          <div class="text-4xl mb-2">🥋</div>
+          <h3 class="font-bold text-primary">Дзюдо</h3>
+        </div>
+        <div class="bg-white rounded-2xl shadow-soft border border-blue-light/40 p-5 text-center shadow-hover transition-all">
+          <div class="text-4xl mb-2">🤼</div>
+          <h3 class="font-bold text-primary">Вольная борьба</h3>
+        </div>
+        <div class="bg-white rounded-2xl shadow-soft border border-blue-light/40 p-5 text-center shadow-hover transition-all">
+          <div class="text-4xl mb-2">🦶</div>
+          <h3 class="font-bold text-primary">Тхэквондо</h3>
+        </div>
+      </div>
+    </div>
+
+    <!-- Достижения -->
+    <div class="bg-gradient-to-br from-blue-50 to-white rounded-3xl p-8 border border-blue-light/50">
+      <h2 class="text-2xl font-bold text-primary mb-6">🏅 Наши достижения</h2>
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+        <div class="bg-white rounded-xl p-6 shadow-soft text-center">
+          <div class="text-3xl font-bold text-primary">15</div>
+          <p class="text-sm text-gray-600 mt-1">золотых медалей<br>на всероссийских турнирах</p>
+        </div>
+        <div class="bg-white rounded-xl p-6 shadow-soft text-center">
+          <div class="text-3xl font-bold text-primary">12</div>
+          <p class="text-sm text-gray-600 mt-1">тренеров с высшей<br>категорией</p>
+        </div>
+        <div class="bg-white rounded-xl p-6 shadow-soft text-center">
+          <div class="text-3xl font-bold text-primary">8</div>
+          <p class="text-sm text-gray-600 mt-1">мастеров спорта<br>международного класса</p>
+        </div>
+      </div>
+    </div>
+
+  </main>
+
+  <!-- ФУТЕР -->
+  <footer class="bg-primary text-white/80 border-t border-blue-700/20 mt-12">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
+      <div class="flex flex-col md:flex-row justify-between items-center gap-4">
+        <div class="flex items-center gap-2">
+          <span class="text-lg font-bold text-white">СШОР Экажево</span>
+          <span class="text-xs bg-white/10 px-2 py-0.5 rounded-full">олимпийский резерв</span>
+        </div>
+        <div class="text-sm text-blue-200/70 text-center md:text-right">
+          <p>© 2026 Все права защищены</p>
+          <p class="text-xs mt-1">Сайт создан для школы олимпийского резерва</p>
+        </div>
+      </div>
+      <div class="mt-6 pt-4 border-t border-blue-700/20 flex flex-wrap justify-center gap-6 text-sm">
+        <a href="index.html" class="hover:text-white transition">Главная</a>
+        <a href="news.html" class="hover:text-white transition">Новости</a>
+        <a href="coaches.html" class="hover:text-white transition">Тренеры</a>
+        <a href="schedule.html" class="hover:text-white transition">График</a>
+        <a href="about.html" class="hover:text-white transition">О нас</a>
+        <a href="docs.html" class="hover:text-white transition">Документы</a>
+        <a href="contacts.html" class="hover:text-white transition">Контакты</a>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
